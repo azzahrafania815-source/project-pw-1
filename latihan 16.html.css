@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nasi Goreng</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff3cd;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #d35400;
+            margin-bottom: 10px;
+        }
+
+        .card {
+            background: white;
+            width: 350px;
+            margin: 0 auto;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .deskripsi {
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        .bahan-title, .cara-title {
+            font-weight: bold;
+            margin-top: 15px;
+            color: #c0392b;
+        }
+
+        ul, ol {
+            text-align: left;
+            margin-left: 40px;
+        }
+
+        .footer {
+            margin-top: 20px;
+            color: #7a7a7a;
+            font-size: 14px;
+        }
+    <style>
+</head>
+<body>
+
+    <h1>Nasi Goreng</h1>
+
+    <div class="card">
+        <img src="url(nasi goreng.jpg)" alt="Nasi Goreng">
+
+        <p class="deskripsi">
+            Nasi goreng adalah makanan khas Indonesia yang dibuat dari nasi 
+            yang digoreng dengan bumbu-bumbu seperti bawang, kecap, dan telur.
+        </p>
+
+        <p class="bahan-title">Bahan-bahan:</p>
+        <ul>
+            <li>Nasi putih</li>
+            <li>Telur</li>
+            <li>Bawang putih</li>
+            <li>Kecap manis</li>
+            <li>Garam & penyedap</li>
+            <li>Minyak goreng</li>
+        </ul>
+
+        <p class="cara-title">Cara Membuat:</p>
+        <ol>
+            <li>Tumis bawang sampai harum.</li>
+            <li>Masukkan telur, orak-arik.</li>
+            <li>Masukkan nasi, aduk rata.</li>
+            <li>Tambahkan kecap, garam, dan penyedap.</li>
+            <li>Masak sampai bumbu meresap.</li>
+        </ol>
+    </div>
+
+    <p class="footer">Website Menu Makanan — Nasi Goreng</p>
+
+</body>
+</html>
